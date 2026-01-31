@@ -36,9 +36,6 @@ export default function Hero() {
         initial="hidden"
         animate="visible"
       >
-        <motion.div className={styles.badge} variants={itemVariants}>
-          👋 Disponible para proyectos
-        </motion.div>
 
         <motion.h1 className={styles.title} variants={itemVariants}>
           Full Stack Developer
@@ -61,20 +58,6 @@ export default function Hero() {
           </a>
         </motion.div>
 
-        <motion.div
-          className={styles.scrollIndicator}
-          initial={{ opacity: 0, y: -20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 1.5, duration: 0.5 }}
-        >
-          <motion.div
-            className={styles.mouse}
-            animate={{ y: [0, 10, 0] }}
-            transition={{ repeat: Infinity, duration: 1.5 }}
-          >
-            <div className={styles.wheel}></div>
-          </motion.div>
-        </motion.div>
       </motion.div>
 
       <div className={styles.backgroundDecoration}>

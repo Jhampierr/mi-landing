@@ -1,7 +1,26 @@
+# dependencies
 node_modules/
-dist/
+
+# next.js
+.next/
+out/
+
+# env files
 .env
 .env.local
-coverage/
+.env.development
+.env.production
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS / editor
 .DS_Store
-/vendor
+.vscode/
+
+*.tsbuildinfo
+
+dist/
+coverage/
